@@ -1,1 +1,1 @@
-Welcome to the nvim-config wiki!
+![](http://i.imgur.com/RncxgUM.png)
